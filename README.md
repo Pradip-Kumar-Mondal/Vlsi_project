@@ -1,2 +1,2 @@
-# Vlsi_project
-All vlsi project
+# BASIC GATES DESIGNED IN CADENCE virtuoso
+All universal gates for VLSI Design
